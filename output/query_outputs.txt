@@ -1,0 +1,149 @@
+============================================================
+MODULE 4 – ADVANCED SQL DATA ANALYTICS
+Student Name: Sumit Dey Sarkar
+Database Name: module4_project
+MySQL Version: 8.0
+============================================================
+
+
+==============================
+CASE A – MUSIC DATABASE (JOINS & SET OPERATIONS)
+==============================
+
+Query 1:
+All tracks with corresponding genre names (INNER JOIN)
+Output File: case1_query1.csv
+
+Query 2:
+All tracks including those without assigned genre (LEFT JOIN)
+Output File: case1_query2.csv
+
+Query 3:
+All genres including those without tracks (RIGHT JOIN)
+Output File: case1_query3.csv
+
+Query 4:
+All possible track-genre combinations (CROSS JOIN)
+Output: Executed Successfully
+
+Query 5:
+Tracks longer than 300000 ms OR price > 0.99 (UNION)
+Output: Executed Successfully
+
+Query 6:
+Tracks longer than 300000 ms OR price > 0.99 (UNION ALL)
+Output: Executed Successfully
+
+Query 7:
+All tracks belonging to 'Rock' genre
+Output: Executed Successfully
+
+Query 8:
+Count of tracks in each genre including zero-track genres
+Output: Executed Successfully
+
+Query 9:
+Genres with no tracks
+Output: Executed Successfully
+
+Query 10:
+All possible track-genre pairings where no tracks are assigned
+Output: Executed Successfully
+
+
+
+==============================
+CASE B – TITANIC DATASET (SUBQUERIES)
+==============================
+
+Query 1:
+Passengers who paid fare higher than average fare
+Output File: case2_query1.csv
+
+Query 2:
+Passengers who travelled in the same class as 'Julia Patel'
+Output File: case2_query2.csv
+
+Query 3:
+Passengers who embarked from the most common embarkation town
+Output File: case2_query3.csv
+
+Query 4:
+Survivors whose age is below average age
+Output File: case2_query4.csv
+
+Query 5:
+Top 10 passengers who paid highest fare
+Output File: case2_query5.csv
+
+Query 6:
+Passengers in classes with above-average survival rate
+Output File: case2_query6.csv
+
+Query 7:
+Passengers on decks with lowest average fare
+Output File: case2_query7.csv
+
+Query 8:
+Passengers whose fare is above average fare of their travel class
+Output File: case2_query8.csv
+
+Query 9:
+Passengers whose age equals average age of their embarked town
+Output File: case2_query9.csv
+
+Query 10:
+Passengers who travelled in the most commonly used deck
+Output File: case2_query10.csv
+
+
+
+==============================
+CASE C – TITANIC DATASET (WINDOW FUNCTIONS)
+==============================
+
+Query 1:
+Identify next passenger within same class (LEAD)
+Output File: case3_query1.csv
+
+Query 2:
+Compare fare with previous passenger within same class (LAG)
+Output File: case3_query2.csv
+
+Query 3:
+Rank passengers by fare within each class (RANK)
+Output File: case3_query3.csv
+
+Query 4:
+Dense rank passengers by age within each class (DENSE_RANK)
+Output File: case3_query4.csv
+
+
+
+==============================
+CASE D – ADVANCED WINDOW ANALYSIS
+==============================
+
+Query 1:
+Row number assigned within each embarkation town
+Output File: case4_query1.csv
+
+Query 2:
+Next female passenger within same class
+Output File: case4_query2.csv
+
+Query 3:
+Compare age of male passengers with previous male passenger
+Output File: case4_query3.csv
+
+Query 4:
+Dense rank survivors based on age within each class
+Output File: case4_query4.csv
+
+
+
+============================================================
+All queries executed successfully.
+All results validated and exported as CSV files.
+Project completed using MySQL Workbench.
+============================================================

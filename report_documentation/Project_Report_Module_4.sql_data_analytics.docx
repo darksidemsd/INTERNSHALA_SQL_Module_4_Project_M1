@@ -1,0 +1,217 @@
+=====================================================================
+MODULE 4 – ADVANCED SQL DATA ANALYTICS PROJECT REPORT
+=====================================================================
+
+Student Name   : Sumit Dey Sarkar
+Database       : module4_project
+Tools Used     : MySQL Workbench 8.0
+Datasets Used  : Track, Genre, Titanic
+Project Type   : Advanced SQL Query Optimization & Analytical Modeling
+=====================================================================
+
+
+
+1. PROJECT OVERVIEW
+---------------------------------------------------------------------
+This project focuses on advanced SQL-based analytical operations using 
+relational database principles. The objective is to optimize structured 
+queries, perform multi-table relational joins, implement subqueries for 
+dynamic filtering, and utilize window functions for advanced analytical 
+processing.
+
+The project is divided into three major analytical sections:
+
+• Case A – Music Database (Joins & Set Operations)
+• Case B – Titanic Dataset (Subqueries & Nested Queries)
+• Case C – Titanic Dataset (Window Functions & Ranking Analytics)
+
+
+
+2. DATABASE DESIGN & ARCHITECTURE
+---------------------------------------------------------------------
+
+Database Name: module4_project
+
+Tables Created:
+
+1. track
+   - TrackId (Primary Key)
+   - Name
+   - AlbumId
+   - MediaTypeId
+   - GenreId (Foreign Key reference)
+   - Composer
+   - Milliseconds
+   - Bytes
+   - UnitPrice
+
+2. genre
+   - GenreId (Primary Key)
+   - Name
+
+3. titanic
+   - PassengerId (Primary Key)
+   - Survived
+   - Pclass
+   - Name
+   - Sex
+   - Age
+   - SibSp
+   - Parch
+   - Ticket
+   - Fare
+   - Cabin
+   - Embarked
+
+The relational mapping between track and genre is established via GenreId.
+
+
+
+3. CASE A – MUSIC DATABASE ANALYSIS
+---------------------------------------------------------------------
+
+Objective:
+To extract relational insights between tracks and genres using SQL joins 
+and set operations.
+
+Key Concepts Implemented:
+• INNER JOIN
+• LEFT JOIN
+• RIGHT JOIN
+• CROSS JOIN
+• UNION
+• UNION ALL
+• GROUP BY with aggregation
+• NULL filtering
+
+Technical Highlights:
+
+• INNER JOIN used to retrieve only valid relational mappings.
+• LEFT and RIGHT JOIN used to detect orphan records.
+• CROSS JOIN generated Cartesian product for analytical exploration.
+• UNION eliminated duplicates while UNION ALL preserved duplicates.
+• GROUP BY with COUNT enabled genre-wise track distribution analysis.
+• IS NULL filtering identified genres with zero track assignments.
+
+Outcome:
+Efficient relational analysis and identification of data gaps in genre-track mappings.
+
+
+
+4. CASE B – TITANIC DATA ANALYSIS USING SUBQUERIES
+---------------------------------------------------------------------
+
+Objective:
+To perform dynamic, nested analytical queries using subqueries for 
+comparative and aggregated filtering.
+
+Key Concepts Implemented:
+• Scalar subqueries
+• Correlated subqueries
+• Aggregation within subqueries
+• ORDER BY with LIMIT
+• Nested filtering logic
+
+Technical Highlights:
+
+• Passengers with fare > AVG(Fare) using scalar subquery.
+• Class comparison using nested SELECT for conditional filtering.
+• Identification of top 10 highest fare payers using ORDER BY + LIMIT.
+• Detection of passengers whose fare exceeded class-level averages.
+• Town-level aggregation for demographic comparisons.
+
+Outcome:
+Demonstrated advanced filtering logic without procedural programming, 
+leveraging SQL’s declarative power for nested analytical operations.
+
+
+
+5. CASE C – ADVANCED WINDOW FUNCTION ANALYSIS
+---------------------------------------------------------------------
+
+Objective:
+To implement advanced analytical ranking and sequential comparison 
+using SQL window functions.
+
+Key Window Functions Used:
+• LEAD()
+• LAG()
+• RANK()
+• DENSE_RANK()
+• ROW_NUMBER()
+
+Technical Highlights:
+
+• LEAD() used to identify sequential passenger mapping within class partitions.
+• LAG() enabled comparative fare and age analysis.
+• RANK() assigned competition ranking with gaps.
+• DENSE_RANK() assigned continuous ranking without gaps.
+• ROW_NUMBER() generated unique sequential identifiers within partitions.
+
+Partitioning Strategy:
+All analytical window functions were partitioned using:
+PARTITION BY Pclass
+PARTITION BY Embarked
+
+Ordering Strategy:
+ORDER BY Fare DESC
+ORDER BY Age DESC
+ORDER BY PassengerId
+
+Outcome:
+Advanced analytical modeling without collapsing rows, maintaining row-level 
+granularity while enabling comparative insight.
+
+
+
+6. PERFORMANCE CONSIDERATIONS
+---------------------------------------------------------------------
+
+• Primary keys ensured indexing efficiency.
+• Aggregations performed using optimized GROUP BY operations.
+• Window functions reduced need for self-joins.
+• Subqueries executed efficiently due to MySQL 8.0 optimization engine.
+• Relational normalization avoided redundancy.
+
+
+
+7. BUSINESS INSIGHTS DERIVED
+---------------------------------------------------------------------
+
+Music Database:
+• Identification of genres lacking track allocation.
+• Detection of premium and long-duration tracks.
+• Genre distribution trends.
+
+Titanic Dataset:
+• High-fare passenger segmentation.
+• Survival rate comparison across classes.
+• Demographic ranking patterns within classes.
+• Embarkation-based passenger distribution analysis.
+
+
+
+8. CONCLUSION
+---------------------------------------------------------------------
+
+This project demonstrates strong competency in:
+
+• Relational database design
+• Multi-table joins
+• Set-based operations
+• Nested subqueries
+• Advanced window analytics
+• Analytical SQL modeling
+
+The implementation showcases the ability to transform raw structured 
+data into actionable analytical insights using pure SQL without reliance 
+on external programming frameworks.
+
+All queries were validated, executed successfully, and exported as CSV 
+outputs for documentation and reproducibility.
+
+
+
+=====================================================================
+PROJECT STATUS: COMPLETED SUCCESSFULLY
+=====================================================================

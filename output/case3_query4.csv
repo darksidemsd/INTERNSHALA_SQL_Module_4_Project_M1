@@ -1,0 +1,5 @@
+Passenger_No,first_name,last_name,survived,pclass,sex,age,parch,fare,embarked,class,who,adult_male,deck,embark_town,alive,alone,DECK_NUMBER
+3,Alex,Urman,1,3,female,26,0,54071,S,Third,woman,False,B,Southampton,yes,True,90
+9,Sigal,Kaufling,1,3,female,27,2,23488,S,Third,woman,False,A,Southampton,yes,False,60
+10,Adam,Vollman,1,2,female,14,0,29047,C,Second,child,False,B,Cherbourg,yes,False,90
+11,Mathew,Himuro,1,3,female,4,1,51428,S,Third,child,False,G,Southampton,yes,False,100
